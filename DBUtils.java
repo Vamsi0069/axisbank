@@ -5,5 +5,3 @@ Hello guys,
 added this line now
 
 New line has been added
-
-added some content in dev branch
